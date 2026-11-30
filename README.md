@@ -2,7 +2,7 @@
 
 Java로 진행하는 **Blind 75** 알고리즘 풀이 아카이브입니다.
 
-- **진도**: `5 / 75` (6.7%)
+- **진도**: `6 / 75` (8.0%)
 - **언어**: Java
 - **구조**: `src/{category}/P{번호}_{문제명}.java` (각 파일 상단에 복잡도·제출 결과·패턴 기록)
 
@@ -10,7 +10,7 @@ Java로 진행하는 **Blind 75** 알고리즘 풀이 아카이브입니다.
 
 | # | 카테고리 | 진도 |
 |---|---|---|
-| 1 | Array | 5 / 10 |
+| 1 | Array | 6 / 10 |
 | 2 | Binary | 0 / 5 |
 | 3 | Dynamic Programming | 0 / 11 |
 | 4 | Graph | 0 / 8 |
@@ -20,7 +20,7 @@ Java로 진행하는 **Blind 75** 알고리즘 풀이 아카이브입니다.
 | 8 | String | 0 / 10 |
 | 9 | Tree | 0 / 14 |
 | 10 | Heap | 0 / 2 |
-| | **합계** | **5 / 75** |
+| | **합계** | **6 / 75** |
 
 ## 풀이 기록
 
@@ -31,3 +31,4 @@ Java로 진행하는 **Blind 75** 알고리즘 풀이 아카이브입니다.
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Array | Easy | HashSet | `O(n)` / `O(n)` | 14 ms (91.78%) / 108.22 MB (29.47%) | [Java](src/array/P0217_ContainsDuplicate.java) |
 | 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Array | Medium | Prefix/Suffix | `O(n)` / `O(1)` | 2 ms (93.69%) / 71.32 MB (64.61%) | [Java](src/array/P0238_ProductOfArrayExceptSelf.java) |
 | 53 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Array | Medium | Kadane's DP | `O(n)` / `O(1)` | 1 ms (100.00%) / 76.65 MB (78.33%) | [Java](src/array/P0053_MaximumSubarray.java) |
+| 152 | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) | Array | Medium | DP (Max/Min) | `O(n)` / `O(1)` | 2 ms (80.85%) / 46.98 MB (41.71%) | [Java](src/array/P0152_MaximumProductSubarray.java) |
