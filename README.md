@@ -2,7 +2,7 @@
 
 Java로 진행하는 **Blind 75** 알고리즘 풀이 아카이브입니다.
 
-- **진도**: `7 / 75` (9.3%)
+- **진도**: `8 / 75` (10.7%)
 - **언어**: Java
 - **구조**: `src/{category}/P{번호}_{문제명}.java` (각 파일 상단에 복잡도·제출 결과·패턴 기록)
 
@@ -17,10 +17,10 @@ Java로 진행하는 **Blind 75** 알고리즘 풀이 아카이브입니다.
 | 5 | Interval | 0 / 5 |
 | 6 | Linked List | 0 / 6 |
 | 7 | Matrix | 0 / 4 |
-| 8 | String | 0 / 10 |
+| 8 | String | 1 / 10 |
 | 9 | Tree | 0 / 14 |
 | 10 | Heap | 0 / 2 |
-| | **합계** | **7 / 75** |
+| | **합계** | **8 / 75** |
 
 ## 풀이 기록
 
@@ -33,3 +33,4 @@ Java로 진행하는 **Blind 75** 알고리즘 풀이 아카이브입니다.
 | 53 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Array | Medium | Kadane's DP | `O(n)` / `O(1)` | 1 ms (100.00%) / 76.65 MB (78.33%) | [Java](src/array/P0053_MaximumSubarray.java) |
 | 152 | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) | Array | Medium | DP (Max/Min) | `O(n)` / `O(1)` | 2 ms (80.85%) / 46.98 MB (41.71%) | [Java](src/array/P0152_MaximumProductSubarray.java) |
 | 153 | [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | Array | Medium | Binary Search | `O(log n)` / `O(1)` | 0 ms (100.00%) / 43.72 MB (20.48%) | [Java](src/array/P0153_FindMinimumInRotatedSortedArray.java) |
+| 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | String | Easy | Frequency Array / HashMap | `O(n)` / `O(1)` | 6 ms (53.12%) / 43.68 MB (92.05%) | [Java](src/string/P0242_ValidAnagram.java) |
