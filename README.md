@@ -2,7 +2,7 @@
 
 Java로 진행하는 **Blind 75** 알고리즘 풀이 아카이브입니다.
 
-- **진도**: `9 / 75` (12.0%)
+- **진도**: `10 / 75` (13.3%)
 - **언어**: Java
 - **구조**: `src/{category}/P{번호}_{문제명}.java` (각 파일 상단에 복잡도·제출 결과·패턴 기록)
 
@@ -17,10 +17,10 @@ Java로 진행하는 **Blind 75** 알고리즘 풀이 아카이브입니다.
 | 5 | Interval | 0 / 5 |
 | 6 | Linked List | 0 / 6 |
 | 7 | Matrix | 0 / 4 |
-| 8 | String | 1 / 10 |
+| 8 | String | 2 / 10 |
 | 9 | Tree | 0 / 14 |
 | 10 | Heap | 0 / 2 |
-| | **합계** | **9 / 75** |
+| | **합계** | **10 / 75** |
 
 ## 풀이 기록
 
@@ -35,3 +35,4 @@ Java로 진행하는 **Blind 75** 알고리즘 풀이 아카이브입니다.
 | 153 | [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | Array | Medium | Binary Search | `O(log n)` / `O(1)` | 0 ms (100.00%) / 43.72 MB (20.48%) | [Java](src/array/P0153_FindMinimumInRotatedSortedArray.java) |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | String | Easy | Frequency Array / HashMap | `O(n)` / `O(1)` | 6 ms (53.12%) / 43.68 MB (92.05%) | [Java](src/string/P0242_ValidAnagram.java) |
 | 33 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Array | Medium | Binary Search | `O(log n)` / `O(1)` | 0 ms (100.00%) / 43.32 MB (56.45%) | [Java](src/array/P0033_SearchInRotatedSortedArray.java) |
+| 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | String | Easy | Stack (ArrayDeque) | `O(n)` / `O(n)` | 3 ms (93.84%) / 42.89 MB (54.54%) | [Java](src/string/P0020_ValidParentheses.java) |
