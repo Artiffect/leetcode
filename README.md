@@ -2,7 +2,7 @@
 
 Java로 진행하는 **Blind 75** 알고리즘 풀이 아카이브입니다.
 
-- **진도**: `10 / 75` (13.3%)
+- **진도**: `11 / 75` (14.7%)
 - **언어**: Java
 - **구조**: `src/{category}/P{번호}_{문제명}.java` (각 파일 상단에 복잡도·제출 결과·패턴 기록)
 
@@ -17,10 +17,10 @@ Java로 진행하는 **Blind 75** 알고리즘 풀이 아카이브입니다.
 | 5 | Interval | 0 / 5 |
 | 6 | Linked List | 0 / 6 |
 | 7 | Matrix | 0 / 4 |
-| 8 | String | 2 / 10 |
+| 8 | String | 3 / 10 |
 | 9 | Tree | 0 / 14 |
 | 10 | Heap | 0 / 2 |
-| | **합계** | **10 / 75** |
+| | **합계** | **11 / 75** |
 
 ## 풀이 기록
 
@@ -36,3 +36,4 @@ Java로 진행하는 **Blind 75** 알고리즘 풀이 아카이브입니다.
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | String | Easy | Frequency Array / HashMap | `O(n)` / `O(1)` | 6 ms (53.12%) / 43.68 MB (92.05%) | [Java](src/string/P0242_ValidAnagram.java) |
 | 33 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Array | Medium | Binary Search | `O(log n)` / `O(1)` | 0 ms (100.00%) / 43.32 MB (56.45%) | [Java](src/array/P0033_SearchInRotatedSortedArray.java) |
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | String | Easy | Stack (ArrayDeque) | `O(n)` / `O(n)` | 3 ms (93.84%) / 42.89 MB (54.54%) | [Java](src/string/P0020_ValidParentheses.java) |
+| 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | String | Easy | Two Pointers | `O(n)` / `O(1)` | 3 ms (86.60%) / 43.45 MB (96.10%) | [Java](src/string/P0125_ValidPalindrome.java) |
